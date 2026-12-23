@@ -8,6 +8,8 @@ on:
 
 jobs:
   build_apk:
+    permissions:
+      contents: write
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
@@ -33,8 +35,8 @@ jobs:
           ls -l assets/fonts
       - run: flutter pub get
       - run: flutter build apk --debug --target-platform android-arm64
-        - name: Rename APK
-          run: mv build/app/outputs/flutter-apk/app-debug.apk build/app/outputs/flutter-apk/app-arm64-v8a-debug.apk
+    - name: Rename APK
+      run: mv build/app/outputs/flutter-apk/app-debug.apk build/app/outputs/flutter-apk/app-arm64-v8a-debug.apk
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
