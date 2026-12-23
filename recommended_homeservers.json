@@ -9,38 +9,6 @@
                 "All",
                 "English"
             ]
-        },
-        {
-            "name": "mozilla.org",
-            "website": "https://mozilla.org",
-            "description": "Matrix homeserver hosted by Mozilla.",
-            "reg_method": "oidc",
-            "languages": [
-                "All",
-                "English"
-            ]
-        },
-        {
-            "name": "tchncs.de",
-            "website": "https://tchncs.de",
-            "description": "A general homeserver. Owner also hosts other FOSS services.",
-            "reg_method": "oidc",
-            "languages": [
-                "All",
-                "English",
-                "Deutsch"
-            ]
-        },
-        {
-            "name": "knoten.chat",
-            "website": "https://knoten.chat",
-            "description": "A general homeserver driven by volunteers.",
-            "reg_method": "oidc",
-            "languages": [
-                "All",
-                "English",
-                "Deutsch"
-            ]
         }
     ]
 }

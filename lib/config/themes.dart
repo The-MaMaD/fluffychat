@@ -56,6 +56,7 @@ abstract class FluffyThemes {
         : colorScheme.surfaceContainer;
     return ThemeData(
       visualDensity: VisualDensity.standard,
+      fontFamily: 'Vazirmatn',
       useMaterial3: true,
       brightness: brightness,
       colorScheme: colorScheme,
